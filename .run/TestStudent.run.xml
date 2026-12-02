@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Дата рождения студента" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="ru.mirea.kulikov.pr2.dates.TestStudent" />
+    <module name="PR2_Kulikov" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

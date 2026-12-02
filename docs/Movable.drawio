@@ -1,0 +1,33 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="part1" name="Часть 1 — точка, круг и прямоугольник">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1100" pageHeight="850">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="movable" value="«interface»&#10;Movable&#10;- - - - - - - - - - - - - - - - - -&#10;+ moveUp(): void&#10;+ moveDown(): void&#10;+ moveLeft(): void&#10;+ moveRight(): void" style="rounded=0;whiteSpace=wrap;html=0;align=left;verticalAlign=top;spacingLeft=10;spacingTop=7;fontFamily=Arial;fontSize=12;fillColor=#f7faff;strokeColor=#37577b;" vertex="1" parent="1"><mxGeometry x="390" y="30" width="225" height="172" as="geometry"/></mxCell>
+        <mxCell id="point" value="MovablePoint&#10;- x: int&#10;- y: int&#10;- xSpeed: int&#10;- ySpeed: int&#10;+ MovablePoint(x, y, xSpeed, ySpeed: int)&#10;+ getXSpeed(): int&#10;+ getYSpeed(): int&#10;+ toString(): String&#10;- - - - - - - - - - - - - - - - - -&#10;+ moveUp(): void&#10;+ moveDown(): void&#10;+ moveLeft(): void&#10;+ moveRight(): void" style="rounded=0;whiteSpace=wrap;html=0;align=left;verticalAlign=top;spacingLeft=10;spacingTop=7;fontFamily=Arial;fontSize=12;fillColor=#f7faff;strokeColor=#37577b;" vertex="1" parent="1"><mxGeometry x="390" y="300" width="245" height="325" as="geometry"/></mxCell>
+        <mxCell id="rectangle" value="MovableRectangle&#10;- topLeft: MovablePoint&#10;- bottomRight: MovablePoint&#10;+ MovableRectangle(x1, y1, x2, y2, xSpeed, ySpeed: int)&#10;+ MovableRectangle(..., topXSpeed, topYSpeed,&#10;  bottomXSpeed, bottomYSpeed: int)&#10;+ SpeedTest(): boolean&#10;+ toString(): String&#10;- - - - - - - - - - - - - - - - - -&#10;+ moveUp(): void&#10;+ moveDown(): void&#10;+ moveLeft(): void&#10;+ moveRight(): void" style="rounded=0;whiteSpace=wrap;html=0;align=left;verticalAlign=top;spacingLeft=10;spacingTop=7;fontFamily=Arial;fontSize=12;fillColor=#f7faff;strokeColor=#37577b;" vertex="1" parent="1"><mxGeometry x="30" y="300" width="325" height="305" as="geometry"/></mxCell>
+        <mxCell id="circle" value="MovableCircle&#10;- center: MovablePoint&#10;- radius: int&#10;+ MovableCircle(x, y, xSpeed, ySpeed, radius: int)&#10;+ toString(): String&#10;- - - - - - - - - - - - - - - - - -&#10;+ moveUp(): void&#10;+ moveDown(): void&#10;+ moveLeft(): void&#10;+ moveRight(): void" style="rounded=0;whiteSpace=wrap;html=0;align=left;verticalAlign=top;spacingLeft=10;spacingTop=7;fontFamily=Arial;fontSize=12;fillColor=#f7faff;strokeColor=#37577b;" vertex="1" parent="1"><mxGeometry x="675" y="300" width="305" height="265" as="geometry"/></mxCell>
+        <mxCell id="edge0" value="реализует" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="point" target="movable"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge1" value="реализует" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="rectangle" target="movable"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge2" value="реализует" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="circle" target="movable"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge3" value="2" style="edgeStyle=orthogonalEdgeStyle;startArrow=diamond;startFill=1;endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="rectangle" target="point"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge4" value="1" style="edgeStyle=orthogonalEdgeStyle;startArrow=diamond;startFill=1;endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="circle" target="point"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="part2" name="Часть 2 — прямоугольник">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1100" pageHeight="850">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="movable" value="«interface»&#10;Movable&#10;- - - - - - - - - - - - - - - - - -&#10;+ moveUp(): void&#10;+ moveDown(): void&#10;+ moveLeft(): void&#10;+ moveRight(): void" style="rounded=0;whiteSpace=wrap;html=0;align=left;verticalAlign=top;spacingLeft=10;spacingTop=7;fontFamily=Arial;fontSize=12;fillColor=#f7faff;strokeColor=#37577b;" vertex="1" parent="1"><mxGeometry x="390" y="30" width="225" height="172" as="geometry"/></mxCell>
+        <mxCell id="point" value="MovablePoint&#10;- x: int&#10;- y: int&#10;- xSpeed: int&#10;- ySpeed: int&#10;+ MovablePoint(x, y, xSpeed, ySpeed: int)&#10;+ getXSpeed(): int&#10;+ getYSpeed(): int&#10;+ toString(): String&#10;- - - - - - - - - - - - - - - - - -&#10;+ moveUp(): void&#10;+ moveDown(): void&#10;+ moveLeft(): void&#10;+ moveRight(): void" style="rounded=0;whiteSpace=wrap;html=0;align=left;verticalAlign=top;spacingLeft=10;spacingTop=7;fontFamily=Arial;fontSize=12;fillColor=#f7faff;strokeColor=#37577b;" vertex="1" parent="1"><mxGeometry x="390" y="300" width="245" height="325" as="geometry"/></mxCell>
+        <mxCell id="rectangle" value="MovableRectangle&#10;- topLeft: MovablePoint&#10;- bottomRight: MovablePoint&#10;+ MovableRectangle(x1, y1, x2, y2, xSpeed, ySpeed: int)&#10;+ MovableRectangle(..., topXSpeed, topYSpeed,&#10;  bottomXSpeed, bottomYSpeed: int)&#10;+ SpeedTest(): boolean&#10;+ toString(): String&#10;- - - - - - - - - - - - - - - - - -&#10;+ moveUp(): void&#10;+ moveDown(): void&#10;+ moveLeft(): void&#10;+ moveRight(): void" style="rounded=0;whiteSpace=wrap;html=0;align=left;verticalAlign=top;spacingLeft=10;spacingTop=7;fontFamily=Arial;fontSize=12;fillColor=#f7faff;strokeColor=#37577b;" vertex="1" parent="1"><mxGeometry x="30" y="300" width="325" height="305" as="geometry"/></mxCell>
+        <mxCell id="edge0" value="реализует" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="point" target="movable"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge1" value="реализует" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="rectangle" target="movable"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge2" value="2" style="edgeStyle=orthogonalEdgeStyle;startArrow=diamond;startFill=1;endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="rectangle" target="point"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
